@@ -4,7 +4,7 @@
 
 const CANTINA_CONFIG = {
   nome: "Cantina Breda di Piave",
-  whatsapp: "551936482918",
+  whatsapp: "5519994242463",
   telefoneFormatado: "(19) 3648-2918",
   endereco: "R. Abolição, 958 - Vila Santa Catarina, Americana - SP",
   fallbacks: {
